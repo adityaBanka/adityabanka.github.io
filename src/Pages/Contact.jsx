@@ -91,6 +91,11 @@ function Contact() {
         </div>
 
       </div>
+      <div>
+        <p className='text-md md:text-center p-[0%]'>
+          Earlier I used to share direct contact details (phone number and email) and a contact form too, but I have removed them to avoid spam and Ai agents and bots misusing the same. You can reach me via the social media links above.
+        </p>
+      </div>
 
       {/* <div className='w-full md:w-180 p-[2%] bg-white/50 rounded-2xl md:rounded-4xl drop-shadow-2xl text-gray-700 space-y-10 animate-fade-in-up'>
 
