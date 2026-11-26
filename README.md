@@ -2,7 +2,7 @@ This my portfolio website.
 
 -Build using Vite and Tailwind CSS.
 
--Hosted on GitHub with GitHub Pages.
+-Hosted on Vercel.
 
 -Linked to my custon domain.
 
@@ -10,4 +10,4 @@ This my portfolio website.
 
 -Made using ReactJS.
 
--This showcases my Front-end, CI/CD and a little bit of Back-end skills.
+-I used to have contact details and a message submission form, but lately Ai agents and bot traffic has been ruining it. Due to this I have removed both my contact details (phone and email) and the contact form. 
